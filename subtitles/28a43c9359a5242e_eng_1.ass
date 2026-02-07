@@ -1,0 +1,388 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.71,0:00:02.34,Default,,0,0,0,,The continent of Summerforth.
+Dialogue: 0,0:00:02.63,0:00:06.09,Default,,0,0,0,,This land was once controlled\Nby seven kingdoms:
+Dialogue: 0,0:00:06.55,0:00:08.05,Default,,0,0,0,,the Kingdom of Rofeille,
+Dialogue: 0,0:00:08.05,0:00:09.38,Default,,0,0,0,,the Kingdom of Ansel,
+Dialogue: 0,0:00:09.38,0:00:10.84,Default,,0,0,0,,the Kingdom of Paradille,
+Dialogue: 0,0:00:10.89,0:00:12.35,Default,,0,0,0,,the Kingdom of Canshiep
+Dialogue: 0,0:00:12.39,0:00:13.68,Default,,0,0,0,,the Kingdom of Sheutz
+Dialogue: 0,0:00:13.68,0:00:15.10,Default,,0,0,0,,the Kingdom of Seitz
+Dialogue: 0,0:00:15.10,0:00:16.52,Default,,0,0,0,,and the Kingdom of Missian.
+Dialogue: 0,0:00:17.14,0:00:20.94,Default,,0,0,0,,Over time, Ansel absorbed the other six
+Dialogue: 0,0:00:21.19,0:00:23.44,Default,,0,0,0,,and changed its name to\Nthe Summerforth Empire.
+Dialogue: 0,0:00:33.95,0:00:36.37,Default,,0,0,0,,Kreiz, Ren, come here.
+Dialogue: 0,0:00:40.08,0:00:41.92,Default,,0,0,0,,Say goodbye to our father.
+Dialogue: 0,0:00:44.50,0:00:46.96,Default,,0,0,0,,He taught me so many things.
+Dialogue: 0,0:00:47.80,0:00:49.13,Default,,0,0,0,,He was an incredible man.
+Dialogue: 0,0:00:57.31,0:00:57.89,Default,,0,0,0,,Lord Ars...
+Dialogue: 0,0:01:03.36,0:01:07.07,Default,,0,0,0,,As of today, I am the\Nmaster of House Louvent!
+Dialogue: 0,0:01:10.11,0:01:13.11,Default,,0,0,0,,Episode 1\NReincarnation and Appraisal
+Dialogue: 0,0:01:33.51,0:01:34.47,Default,,0,0,0,,Good morning!
+Dialogue: 0,0:01:34.47,0:01:36.76,Default,,0,0,0,,I hear something ... What is it?
+Dialogue: 0,0:01:37.72,0:01:39.76,Default,,0,0,0,,Oh, you silly little boy.
+Dialogue: 0,0:01:39.77,0:01:40.31,Default,,0,0,0,,Who's that?
+Dialogue: 0,0:01:40.60,0:01:42.94,Default,,0,0,0,,I'm surprised that man's son\Ncould have such a gentle face.
+Dialogue: 0,0:01:43.31,0:01:45.15,Default,,0,0,0,,Am I ... in the hospital?
+Dialogue: 0,0:01:45.86,0:01:48.28,Default,,0,0,0,,Is this lady a nurse?
+Dialogue: 0,0:01:48.94,0:01:50.90,Default,,0,0,0,,Looks like a pretty old hospital ...
+Dialogue: 0,0:01:53.53,0:01:54.53,Default,,0,0,0,,A flying dog?!
+Dialogue: 0,0:01:55.57,0:01:56.03,Default,,0,0,0,,Oh, my.
+Dialogue: 0,0:01:56.62,0:01:58.87,Default,,0,0,0,,I think he likes you, too.
+Dialogue: 0,0:01:59.41,0:02:01.58,Default,,0,0,0,,I've set your tea over there, milady.
+Dialogue: 0,0:02:01.96,0:02:02.63,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:02:04.88,0:02:07.34,Default,,0,0,0,,Your son is truly adorable.
+Dialogue: 0,0:02:08.13,0:02:10.88,Default,,0,0,0,,You think so?\NWait, what? Is that ... me?
+Dialogue: 0,0:02:11.84,0:02:13.76,Default,,0,0,0,,In the 200th year of the\NSummerforth Calendar,
+Dialogue: 0,0:02:13.80,0:02:18.26,Default,,0,0,0,,Ars Louvent was born in Lamberg\Nin the province of Missian.
+Dialogue: 0,0:02:19.43,0:03:43.93,Default,,0,0,0,,[Title Song Playing]
+Dialogue: 0,0:03:50.23,0:03:51.27,Default,,0,0,0,,Three Years Later
+Dialogue: 0,0:03:54.11,0:03:54.86,Default,,0,0,0,,Lord Ars!
+Dialogue: 0,0:03:57.15,0:03:58.65,Default,,0,0,0,,I've brought your tea.
+Dialogue: 0,0:03:59.74,0:04:01.28,Default,,0,0,0,,Thank you so much!
+Dialogue: 0,0:04:02.45,0:04:06.79,Default,,0,0,0,,It turns out I died and was reincarnated\Nas someone named Ars Louvent.
+Dialogue: 0,0:04:07.33,0:04:10.00,Default,,0,0,0,,I've since mastered reading and writing,
+Dialogue: 0,0:04:10.04,0:04:12.67,Default,,0,0,0,,and I've become fairly knowledgeable\Nabout this new world.
+Dialogue: 0,0:04:13.46,0:04:18.63,Default,,0,0,0,,I was born in the Summerforth Empire,\Nwhich rules the continent of Summerforth.
+Dialogue: 0,0:04:19.13,0:04:23.55,Default,,0,0,0,,I'd never seen a world map like this,\Nso where I'm now, I think it's not Earth.
+Dialogue: 0,0:04:24.26,0:04:28.89,Default,,0,0,0,,There's also a technique known as "magic"\Nthat lets you conjure mysterious phenomena.
+Dialogue: 0,0:04:29.23,0:04:31.15,Default,,0,0,0,,It's like the world of a video game!
+Dialogue: 0,0:04:31.90,0:04:35.49,Default,,0,0,0,,The Louvent family\NI was born into is a noble household.
+Dialogue: 0,0:04:36.44,0:04:40.90,Default,,0,0,0,,We manage a small region of a few\Nthousand people, called Lamberg.
+Dialogue: 0,0:04:41.57,0:04:45.24,Default,,0,0,0,,Our house is so big and pretty\Nthat I thought it was a castle!
+Dialogue: 0,0:04:45.29,0:04:48.59,Default,,0,0,0,,We've got lots of servants\Nwho always look after us.
+Dialogue: 0,0:04:49.16,0:04:53.21,Default,,0,0,0,,We also have a live-in chef\Nwho cooks delicious food for us every day.
+Dialogue: 0,0:04:53.59,0:04:55.80,Default,,0,0,0,,Getting reincarnated was great!
+Dialogue: 0,0:04:56.96,0:04:58.55,Default,,0,0,0,,I also learned one other thing.
+Dialogue: 0,0:04:59.05,0:05:02.72,Default,,0,0,0,,I appear to have a power\Nthat nobody else does.
+Dialogue: 0,0:05:07.27,0:05:08.44,Default,,0,0,0,,Hello everyone!
+Dialogue: 0,0:05:08.68,0:05:10.64,Default,,0,0,0,,Is it all right if I watch from here?
+Dialogue: 0,0:05:11.06,0:05:11.85,Default,,0,0,0,,That's fine!
+Dialogue: 0,0:05:12.10,0:05:14.35,Default,,0,0,0,,The young master sure comes here often.
+Dialogue: 0,0:05:14.52,0:05:17.23,Default,,0,0,0,,And he's only three!\NHe'll be a real hellraiser someday
+Dialogue: 0,0:05:18.78,0:05:20.70,Default,,0,0,0,,Hey, get it right!
+Dialogue: 0,0:05:20.70,0:05:22.83,Default,,0,0,0,,Darn it... One more try!
+Dialogue: 0,0:05:24.91,0:05:27.04,Default,,0,0,0,,The ability I have that no one else does...
+Dialogue: 0,0:05:27.62,0:05:28.79,Default,,0,0,0,,It's called...
+Dialogue: 0,0:05:28.79,0:05:30.00,Default,,0,0,0,,Appraisal!
+Dialogue: 0,0:05:35.92,0:05:38.05,Default,,0,0,0,,He has high aptitude as an archer.
+Dialogue: 0,0:05:38.17,0:05:40.42,Default,,0,0,0,,That means he'd be good with bows!
+Dialogue: 0,0:05:45.01,0:05:46.76,Default,,0,0,0,,E-Excuse me, Millais?
+Dialogue: 0,0:05:46.93,0:05:48.56,Default,,0,0,0,,Yes, young master?
+Dialogue: 0,0:05:48.72,0:05:51.35,Default,,0,0,0,,And wait...you know my name?
+Dialogue: 0,0:05:51.56,0:05:54.31,Default,,0,0,0,,Um, have you ever used a bow?
+Dialogue: 0,0:05:54.35,0:05:55.85,Default,,0,0,0,,A bow?
+Dialogue: 0,0:05:55.86,0:05:58.03,Default,,0,0,0,,I wouldn't be caught dead\Nwith a weapon like that.
+Dialogue: 0,0:05:58.19,0:06:02.69,Default,,0,0,0,,A real man doesn't shoot at his\Nenemies from a safe distance.
+Dialogue: 0,0:06:02.74,0:06:04.12,Default,,0,0,0,,All right, but..
+Dialogue: 0,0:06:04.24,0:06:07.79,Default,,0,0,0,,I think you'd handle a bow really well.
+Dialogue: 0,0:06:08.20,0:06:10.20,Default,,0,0,0,,Would you be willing to try?
+Dialogue: 0,0:06:11.29,0:06:11.79,Default,,0,0,0,,But...
+Dialogue: 0,0:06:12.62,0:06:14.29,Default,,0,0,0,,The young master's asking!
+Dialogue: 0,0:06:14.42,0:06:15.25,Default,,0,0,0,,Give it a try!
+Dialogue: 0,0:06:16.00,0:06:18.50,Default,,0,0,0,,I've never even shot a bow before, though.
+Dialogue: 0,0:06:18.84,0:06:22.26,Default,,0,0,0,,Millais, you should move closer\Nif this is your first time.
+Dialogue: 0,0:06:22.42,0:06:25.17,Default,,0,0,0,,No, please try it from right there.
+Dialogue: 0,0:06:34.90,0:06:36.90,Default,,0,0,0,,That was luck! Just dumb luck!
+Dialogue: 0,0:06:36.90,0:06:39.15,Default,,0,0,0,,Hey, Millais, try that again.
+Dialogue: 0,0:06:39.44,0:06:40.53,Default,,0,0,0,,S-Sure...
+Dialogue: 0,0:06:44.91,0:06:47.08,Default,,0,0,0,,You should be an archer, son!
+Dialogue: 0,0:06:47.24,0:06:49.28,Default,,0,0,0,,You stink with a spear anyway!
+Dialogue: 0,0:06:49.41,0:06:51.00,Default,,0,0,0,,You're a natural, man!
+Dialogue: 0,0:06:50.99,0:06:54.04,Default,,0,0,0,,I-I guess using a bow wouldn't be so bad!
+Dialogue: 0,0:06:54.04,0:06:56.67,Default,,0,0,0,,All's fair in war, after all!
+Dialogue: 0,0:06:56.88,0:07:01.09,Default,,0,0,0,,But young master, how did you know\NMillais would have talent with a bow?
+Dialogue: 0,0:07:01.26,0:07:02.97,Default,,0,0,0,,U-Um, well...
+Dialogue: 0,0:07:06.22,0:07:07.05,Default,,0,0,0,,It was instinct!
+Dialogue: 0,0:07:07.55,0:07:08.47,Default,,0,0,0,,Instinct, huh?
+Dialogue: 0,0:07:08.80,0:07:10.55,Default,,0,0,0,,That's really something!
+Dialogue: 0,0:07:10.93,0:07:15.18,Default,,0,0,0,,If I said, "I can see numerical values\Nrepresenting his abilities and aptitudes,"
+Dialogue: 0,0:07:15.39,0:07:17.31,Default,,0,0,0,,I doubt they'd believe me.
+Dialogue: 0,0:07:17.94,0:07:20.94,Default,,0,0,0,,But this ability is definitely for real.
+Dialogue: 0,0:07:21.53,0:07:24.74,Default,,0,0,0,,Thing is, I just can't use it\Non myself for some reason,
+Dialogue: 0,0:07:25.11,0:07:28.36,Default,,0,0,0,,which is kind of a shame\Nthough I'm also afraid of what I'd see.
+Dialogue: 0,0:07:31.20,0:07:33.91,Default,,0,0,0,,Another delicious looking dinner!
+Dialogue: 0,0:07:34.08,0:07:34.96,Default,,0,0,0,,Ars...
+Dialogue: 0,0:07:34.96,0:07:36.09,Default,,0,0,0,,Y-Yes?
+Dialogue: 0,0:07:36.42,0:07:40.26,Default,,0,0,0,,I'm told you discovered\NMillais's talent for archery.
+Dialogue: 0,0:07:40.67,0:07:42.01,Default,,0,0,0,,Yes father...
+Dialogue: 0,0:07:42.80,0:07:45.01,Default,,0,0,0,,This is my father in this world.
+Dialogue: 0,0:07:45.38,0:07:49.26,Default,,0,0,0,,He always looks a little angry,\Nso he honestly kind of scares me.
+Dialogue: 0,0:07:53.02,0:07:58.32,Default,,0,0,0,,But he's an amazing man who rose from\Nfarmer to noble using his martial prowess!
+Dialogue: 0,0:07:58.94,0:08:03.03,Default,,0,0,0,,His Prowess stat is so high,\Nhe can take out 10 men single-handedly!
+Dialogue: 0,0:08:03.86,0:08:04.53,Default,,0,0,0,,Ars...
+Dialogue: 0,0:08:04.74,0:08:06.03,Default,,0,0,0,,Yes, Father?!
+Dialogue: 0,0:08:06.49,0:08:08.66,Default,,0,0,0,,I want you to sharp that instinct of yours.
+Dialogue: 0,0:08:09.11,0:08:11.03,Default,,0,0,0,,You'll be the lord of this land someday.
+Dialogue: 0,0:08:11.49,0:08:17.08,Default,,0,0,0,,The ability to discern the gifts of others\Nis an important talent for a lord.
+Dialogue: 0,0:08:17.92,0:08:18.92,Default,,0,0,0,,Y-Yes, sir!
+Dialogue: 0,0:08:19.17,0:08:22.59,Default,,0,0,0,,That's right.\NI'll be lord of this land one day.
+Dialogue: 0,0:08:23.38,0:08:24.97,Default,,0,0,0,,Have mine, too!
+Dialogue: 0,0:08:25.13,0:08:27.17,Default,,0,0,0,,I want you to grow up fast.
+Dialogue: 0,0:08:27.34,0:08:29.09,Default,,0,0,0,,Yes, sir!\NI'll try!
+Dialogue: 0,0:08:30.01,0:08:33.85,Default,,0,0,0,,Ever since that day, I've studies\Nmore and more about the empire.
+Dialogue: 0,0:08:35.35,0:08:37.23,Default,,0,0,0,,And I realized something in the process.
+Dialogue: 0,0:08:38.19,0:08:41.61,Default,,0,0,0,,The future ahead of me is not a bright one.
+Dialogue: 0,0:08:42.36,0:08:45.15,Default,,0,0,0,,The rulers of the\NSummerforth Empire are corrupt
+Dialogue: 0,0:08:45.44,0:08:47.78,Default,,0,0,0,,and peasant revolts are erupting all over.
+Dialogue: 0,0:08:48.95,0:08:53.41,Default,,0,0,0,,Various nobles are focusing on\Nautonomy to quell the revolts
+Dialogue: 0,0:08:53.53,0:08:54.99,Default,,0,0,0,,but the nation remains in chaos.
+Dialogue: 0,0:08:55.29,0:09:00.46,Default,,0,0,0,,If nothing changes, I fear the empire\Nwill fall, leading to widespread war.
+Dialogue: 0,0:09:01.38,0:09:04.93,Default,,0,0,0,,If that happens, as lord,\NI'll have to lead our forces into battle.
+Dialogue: 0,0:09:06.00,0:09:07.84,Default,,0,0,0,,Me...going to war?
+Dialogue: 0,0:09:12.39,0:09:18.02,Default,,0,0,0,,Can someone like me...really\Nkeep the people of Lamberg safe?
+Dialogue: 0,0:09:20.48,0:09:23.11,Default,,0,0,0,,They've all been so kind to me.
+Dialogue: 0,0:09:23.81,0:09:25.48,Default,,0,0,0,,I want to protect them at any cost.
+Dialogue: 0,0:09:26.69,0:09:31.95,Default,,0,0,0,,The ability to discern the gifts of others\Nis an important talent for a lord.
+Dialogue: 0,0:09:45.67,0:09:47.26,Default,,0,0,0,,Oh, Lord Ars!
+Dialogue: 0,0:09:47.63,0:09:50.97,Default,,0,0,0,,It's rare to see you in town\Nall by yourself.
+Dialogue: 0,0:09:51.30,0:09:52.38,Default,,0,0,0,,Out shopping, are you?
+Dialogue: 0,0:09:52.55,0:09:54.64,Default,,0,0,0,,Y-Yes something like that!
+Dialogue: 0,0:09:54.85,0:09:56.14,Default,,0,0,0,,Oh, I see!
+Dialogue: 0,0:10:12.36,0:10:13.74,Default,,0,0,0,,I'm exhausted...
+Dialogue: 0,0:10:13.99,0:10:17.66,Default,,0,0,0,,Using Appraisal so much at\Nonce really tires out my eyes.
+Dialogue: 0,0:10:18.24,0:10:19.53,Default,,0,0,0,,Get out!
+Dialogue: 0,0:10:20.91,0:10:23.25,Default,,0,0,0,,I've got nothing to\Nsell to the likes of you!
+Dialogue: 0,0:10:27.50,0:10:30.09,Default,,0,0,0,,He doesn't look like the folks around here.
+Dialogue: 0,0:10:30.13,0:10:31.22,Default,,0,0,0,,Who is he?
+Dialogue: 0,0:10:31.47,0:10:33.06,Default,,0,0,0,,Hey, it's a Marcan!
+Dialogue: 0,0:10:33.09,0:10:34.30,Default,,0,0,0,,Don't get close.
+Dialogue: 0,0:10:34.34,0:10:35.30,Default,,0,0,0,,He's filthy.
+Dialogue: 0,0:10:35.68,0:10:37.93,Default,,0,0,0,,What's a Marcan doing here?
+Dialogue: 0,0:10:38.22,0:10:39.26,Default,,0,0,0,,A Marcan!
+Dialogue: 0,0:10:39.72,0:10:44.48,Default,,0,0,0,,They're a group of people who came\Nto Summerforth from across the sea.
+Dialogue: 0,0:10:44.90,0:10:47.74,Default,,0,0,0,,Most of them were brought as slaves...
+Dialogue: 0,0:10:52.82,0:10:53.70,Default,,0,0,0,,Here!
+Dialogue: 0,0:10:55.78,0:10:57.66,Default,,0,0,0,,You can have this if you'd like.
+Dialogue: 0,0:10:57.95,0:10:59.03,Default,,0,0,0,,The heck?
+Dialogue: 0,0:10:59.12,0:11:01.04,Default,,0,0,0,,Who would help a Marcan?
+Dialogue: 0,0:11:01.16,0:11:03.58,Default,,0,0,0,,Isn't that the heir to House Louvent?
+Dialogue: 0,0:11:03.62,0:11:04.75,Default,,0,0,0,,House Louvent?
+Dialogue: 0,0:11:05.58,0:11:06.46,Default,,0,0,0,,Take it!
+Dialogue: 0,0:11:13.30,0:11:14.09,Default,,0,0,0,,Thank you!
+Dialogue: 0,0:11:14.38,0:11:15.30,Default,,0,0,0,,You're welcome.
+Dialogue: 0,0:11:18.97,0:11:20.22,Default,,0,0,0,,Are you all r-
+Dialogue: 0,0:11:30.11,0:11:33.24,Default,,0,0,0,,H-H-He's Nobunaga!
+Dialogue: 0,0:11:33.28,0:11:35.45,Default,,0,0,0,,Incredible stats without a single flaw!
+Dialogue: 0,0:11:35.61,0:11:40.41,Default,,0,0,0,,Abilities on par with one of\NJapan's greatest figures, Oda Nobunaga!
+Dialogue: 0,0:11:40.41,0:11:44.21,Default,,0,0,0,,He'll be a force to reckon\Nwith down the line!
+Dialogue: 0,0:11:48.75,0:11:51.00,Default,,0,0,0,,Thank you for the bread.
+Dialogue: 0,0:11:51.75,0:11:53.21,Default,,0,0,0,,I'll be going now.
+Dialogue: 0,0:12:06.19,0:12:08.23,Default,,0,0,0,,You really shouldn't follow me.
+Dialogue: 0,0:12:08.27,0:12:09.40,Default,,0,0,0,,The adults will be angry.
+Dialogue: 0,0:12:09.65,0:12:10.48,Default,,0,0,0,,Please!
+Dialogue: 0,0:12:10.98,0:12:13.94,Default,,0,0,0,,Will you become my retainer?
+Dialogue: 0,0:12:15.78,0:12:17.28,Default,,0,0,0,,Y-Your retainer?
+Dialogue: 0,0:12:17.28,0:12:18.07,Default,,0,0,0,,Yes!
+Dialogue: 0,0:12:18.16,0:12:20.87,Default,,0,0,0,,I want to use Appraisal to\Ngather the best of the best
+Dialogue: 0,0:12:20.87,0:12:23.08,Default,,0,0,0,,and make my domain stronger.
+Dialogue: 0,0:12:23.33,0:12:25.54,Default,,0,0,0,,Like...for pretend?
+Dialogue: 0,0:12:26.16,0:12:27.20,Default,,0,0,0,,N-No!
+Dialogue: 0,0:12:27.41,0:12:29.29,Default,,0,0,0,,I'm Ars Louvent.
+Dialogue: 0,0:12:29.29,0:12:32.13,Default,,0,0,0,,I'm the son of the lord of this village.
+Dialogue: 0,0:12:32.13,0:12:34.47,Default,,0,0,0,,Look! This is the Louvent family crest!
+Dialogue: 0,0:12:34.92,0:12:36.13,Default,,0,0,0,,The lord's son?
+Dialogue: 0,0:12:36.38,0:12:38.59,Default,,0,0,0,,I can sense great talent in you!
+Dialogue: 0,0:12:38.68,0:12:40.77,Default,,0,0,0,,I want you to become my retainer!
+Dialogue: 0,0:12:41.26,0:12:42.55,Default,,0,0,0,,You sense talent?
+Dialogue: 0,0:12:42.76,0:12:44.47,Default,,0,0,0,,But we only just met.
+Dialogue: 0,0:12:44.52,0:12:46.27,Default,,0,0,0,,How could you possibly sense that?
+Dialogue: 0,0:12:46.52,0:12:49.36,Default,,0,0,0,,I just...know certain things!
+Dialogue: 0,0:12:49.85,0:12:53.85,Default,,0,0,0,,I'm grateful for your kindness\NI don't want to cause you any trouble now.
+Dialogue: 0,0:12:54.61,0:12:57.91,Default,,0,0,0,,People wouldn't think well of you\Nfor taking in a Marcan like me.
+Dialogue: 0,0:12:58.74,0:12:59.95,Default,,0,0,0,,D-Don't worry about that!
+Dialogue: 0,0:13:00.03,0:13:01.66,Default,,0,0,0,,I'll figure something out!
+Dialogue: 0,0:13:02.12,0:13:03.16,Default,,0,0,0,,Sorry, no!
+Dialogue: 0,0:13:03.20,0:13:04.37,Default,,0,0,0,,But thanks for the bread.
+Dialogue: 0,0:13:06.95,0:13:11.00,Default,,0,0,0,,I might never meet anyone\Nwith such incredible stats again!
+Dialogue: 0,0:13:11.29,0:13:13.00,Default,,0,0,0,,I can't let him leave!
+Dialogue: 0,0:13:16.67,0:13:18.55,Default,,0,0,0,,You need more than just bread, right?
+Dialogue: 0,0:13:18.59,0:13:23.43,Default,,0,0,0,,Our family has an amazing chef who'll make\Nyou all the delicious food you can eat.
+Dialogue: 0,0:13:23.47,0:13:26.18,Default,,0,0,0,,Steak, beef stew, meat pies, rolls!
+Dialogue: 0,0:13:26.18,0:13:29.02,Default,,0,0,0,,We've got wine and cake, too!
+Dialogue: 0,0:13:31.65,0:13:34.57,Default,,0,0,0,,You really are the son of the local lord.
+Dialogue: 0,0:13:36.32,0:13:38.49,Default,,0,0,0,,Go on! Eat all you-
+Dialogue: 0,0:13:41.20,0:13:42.66,Default,,0,0,0,,I'm terribly sorry.
+Dialogue: 0,0:13:43.28,0:13:46.62,Default,,0,0,0,,We simply can't serve you\Nthe same fare as Lord Ars.
+Dialogue: 0,0:13:48.12,0:13:51.50,Default,,0,0,0,,You've only been allowed\Ninto our home at Lord Ars's request.
+Dialogue: 0,0:13:51.92,0:13:55.59,Default,,0,0,0,,We ask that you leave immediately\Nafter you finish your meal.
+Dialogue: 0,0:13:56.38,0:13:58.63,Default,,0,0,0,,The discrimination\Nagainst Marcans runs deep.
+Dialogue: 0,0:13:59.09,0:14:01.63,Default,,0,0,0,,It will be difficult to persuade\Nand change them.
+Dialogue: 0,0:14:10.77,0:14:12.06,Default,,0,0,0,,Let's eat together!
+Dialogue: 0,0:14:12.48,0:14:13.65,Default,,0,0,0,,Lord Ars!
+Dialogue: 0,0:14:14.23,0:14:15.32,Default,,0,0,0,,Y-Young master!
+Dialogue: 0,0:14:15.40,0:14:17.94,Default,,0,0,0,,This man is my honored guest!
+Dialogue: 0,0:14:19.28,0:14:20.57,Default,,0,0,0,,Forgive us.
+Dialogue: 0,0:14:20.74,0:14:22.33,Default,,0,0,0,,We'll serve him the same fare.
+Dialogue: 0,0:14:29.62,0:14:32.08,Default,,0,0,0,,What were you doing in that village, Rietz?
+Dialogue: 0,0:14:33.12,0:14:35.75,Default,,0,0,0,,I used to be a part of band of mercenaries.
+Dialogue: 0,0:14:36.38,0:14:38.84,Default,,0,0,0,,Lots of my comrades died in battle
+Dialogue: 0,0:14:39.13,0:14:41.26,Default,,0,0,0,,and the group disbanded.
+Dialogue: 0,0:14:41.72,0:14:45.43,Default,,0,0,0,,I've been wandering aimlessly since,\Nand then I wound up here.
+Dialogue: 0,0:14:46.09,0:14:48.76,Default,,0,0,0,,You didn't join another mercenary group?
+Dialogue: 0,0:14:49.18,0:14:50.10,Default,,0,0,0,,I can't!
+Dialogue: 0,0:14:50.31,0:14:54.27,Default,,0,0,0,,There is no place that would hire\Na child like me without any reputation.
+Dialogue: 0,0:14:54.81,0:14:58.27,Default,,0,0,0,,I'd been with my previous\Ngroup since I was little.
+Dialogue: 0,0:14:59.36,0:15:01.24,Default,,0,0,0,,That must have been so hard.
+Dialogue: 0,0:15:02.78,0:15:03.74,Default,,0,0,0,,Lord Ars,
+Dialogue: 0,0:15:03.95,0:15:06.16,Default,,0,0,0,,shouldn't you be\Nseeing your guest off soon?
+Dialogue: 0,0:15:06.66,0:15:07.70,Default,,0,0,0,,I can't do that!
+Dialogue: 0,0:15:08.49,0:15:11.45,Default,,0,0,0,,I brought this man here\Nto make him my retainer.
+Dialogue: 0,0:15:11.66,0:15:14.12,Default,,0,0,0,,What?!\NO-Out of the question!
+Dialogue: 0,0:15:14.12,0:15:17.33,Default,,0,0,0,,Think of what Lord Raven would say!
+Dialogue: 0,0:15:19.80,0:15:21.22,Default,,0,0,0,,I think I understand.
+Dialogue: 0,0:15:22.84,0:15:26.47,Default,,0,0,0,,We're talking about this Marcan here, yes?
+Dialogue: 0,0:15:30.14,0:15:30.81,Default,,0,0,0,,Unacceptable!
+Dialogue: 0,0:15:30.93,0:15:35.18,Default,,0,0,0,,Taking a Marcan as a retainer\Nis an outrageously foolish act.
+Dialogue: 0,0:15:35.44,0:15:36.69,Default,,0,0,0,,Throw him out at once.
+Dialogue: 0,0:15:36.85,0:15:39.60,Default,,0,0,0,,Rietz Muses has incredible talents.
+Dialogue: 0,0:15:39.82,0:15:43.45,Default,,0,0,0,,We'll be missing out terribly\Nif we don't make him a retainer.
+Dialogue: 0,0:15:44.36,0:15:45.49,Default,,0,0,0,,Listen, Ars!
+Dialogue: 0,0:15:45.70,0:15:50.71,Default,,0,0,0,,Marcans are overwhelmingly\Ninferior to Summerforthians.
+Dialogue: 0,0:15:51.37,0:15:53.41,Default,,0,0,0,,They cannot have "incredible talents."
+Dialogue: 0,0:15:53.70,0:15:58.54,Default,,0,0,0,,Even father believes the conventional\Nwisdom about Marcans, but...
+Dialogue: 0,0:15:59.38,0:16:02.93,Default,,0,0,0,,I believe this man will be\Nindispensable for Lamberg's future.
+Dialogue: 0,0:16:04.34,0:16:06.76,Default,,0,0,0,,I don't know anything\Nabout Marcans as a whole.
+Dialogue: 0,0:16:07.01,0:16:11.01,Default,,0,0,0,,But I'm positive\Nthat Rietz has god-given talents.
+Dialogue: 0,0:16:11.26,0:16:16.27,Default,,0,0,0,,If you doubt me,\Nwhy not test his abilities yourself?
+Dialogue: 0,0:16:16.94,0:16:19.11,Default,,0,0,0,,What makes you so sure of his talent?
+Dialogue: 0,0:16:19.73,0:16:21.44,Default,,0,0,0,,I just know certain things.
+Dialogue: 0,0:16:21.82,0:16:25.37,Default,,0,0,0,,I'll admit you recognized\NMillais's talent for the bow.
+Dialogue: 0,0:16:25.86,0:16:26.65,Default,,0,0,0,,Yes!
+Dialogue: 0,0:16:26.82,0:16:27.82,Default,,0,0,0,,It's just like that.
+Dialogue: 0,0:16:27.99,0:16:32.04,Default,,0,0,0,,My instinct is telling me that\Nhe has unprecedented talent.
+Dialogue: 0,0:16:33.70,0:16:36.29,Default,,0,0,0,,If you insist, I'll test him.
+Dialogue: 0,0:16:36.75,0:16:39.88,Default,,0,0,0,,If he proves talented,\NI'll employ him as a soldier.
+Dialogue: 0,0:16:40.46,0:16:41.92,Default,,0,0,0,,Thank you, Father!
+Dialogue: 0,0:16:42.29,0:16:44.29,Default,,0,0,0,,Even if he starts in the rank and file,
+Dialogue: 0,0:16:44.30,0:16:46.72,Default,,0,0,0,,knowing Rietz,\Nhe'll quickly make a name of himself.
+Dialogue: 0,0:16:46.72,0:16:50.02,Default,,0,0,0,,Then my father, who believes in meritocracy\Nwill have to promote him.
+Dialogue: 0,0:16:50.05,0:16:51.97,Default,,0,0,0,,The test will be simple.
+Dialogue: 0,0:16:52.89,0:16:54.98,Default,,0,0,0,,He'll fight in a mock duel with me.
+Dialogue: 0,0:16:55.14,0:16:57.10,Default,,0,0,0,,If he wins, he passes.
+Dialogue: 0,0:16:58.48,0:16:59.98,Default,,0,0,0,,Um, but father...
+Dialogue: 0,0:17:00.10,0:17:02.90,Default,,0,0,0,,He's just fourteen years old.
+Dialogue: 0,0:17:02.90,0:17:06.61,Default,,0,0,0,,And you're blessed with\Ngod-given skill in battle yourself.
+Dialogue: 0,0:17:06.94,0:17:12.90,Default,,0,0,0,,I'm not sure he stands a chance against\Nyou under the current circumstances...
+Dialogue: 0,0:17:13.28,0:17:15.28,Default,,0,0,0,,Did you not say he's talented?
+Dialogue: 0,0:17:15.58,0:17:16.67,Default,,0,0,0,,He is...
+Dialogue: 0,0:17:20.50,0:17:22.09,Default,,0,0,0,,We won't fight on even footing.
+Dialogue: 0,0:17:23.75,0:17:25.25,Default,,0,0,0,,I'll give him a handicap.
+Dialogue: 0,0:17:25.59,0:17:28.43,Default,,0,0,0,,A handicap?\NThis might work out, then...
+Dialogue: 0,0:17:29.22,0:17:30.35,Default,,0,0,0,,Understood!
+Dialogue: 0,0:17:30.55,0:17:32.59,Default,,0,0,0,,Do you agree to that, Rietz?
+Dialogue: 0,0:17:33.14,0:17:35.35,Default,,0,0,0,,Er...Y-Yes!
+Dialogue: 0,0:17:36.35,0:17:38.35,Default,,0,0,0,,Let us proceed then!
+Dialogue: 0,0:17:41.69,0:17:43.36,Default,,0,0,0,,Um, Lord Ars...
+Dialogue: 0,0:17:44.11,0:17:48.24,Default,,0,0,0,,Why are you fighting so hard\Nto take a Marcan as a retainer?
+Dialogue: 0,0:17:48.53,0:17:49.82,Default,,0,0,0,,Is it pity?
+Dialogue: 0,0:17:49.99,0:17:51.07,Default,,0,0,0,,Rietz...
+Dialogue: 0,0:17:51.28,0:17:54.20,Default,,0,0,0,,Do you not want to be a\Nretainer for House Louvent?
+Dialogue: 0,0:17:54.49,0:17:57.54,Default,,0,0,0,,If you don't, I can tell my father\Nto call this off right now...
+Dialogue: 0,0:17:57.58,0:17:58.58,Default,,0,0,0,,No, that's not it.
+Dialogue: 0,0:17:58.91,0:18:01.29,Default,,0,0,0,,The offer to be your\Nretainer makes me happy.
+Dialogue: 0,0:18:01.71,0:18:04.34,Default,,0,0,0,,It' the best offer\NI've ever had in my life.
+Dialogue: 0,0:18:05.21,0:18:08.01,Default,,0,0,0,,It just...feels sort of\Nunbelievable, honestly.
+Dialogue: 0,0:18:08.96,0:18:12.46,Default,,0,0,0,,We, Marcans, are persecuted wherever we go.
+Dialogue: 0,0:18:13.01,0:18:15.10,Default,,0,0,0,,I need you, Rietz!
+Dialogue: 0,0:18:16.31,0:18:19.48,Default,,0,0,0,,I'm going to be lord of this land someday.
+Dialogue: 0,0:18:19.81,0:18:22.90,Default,,0,0,0,,When that time comes,\NI want you by my side helping me!
+Dialogue: 0,0:18:24.56,0:18:25.64,Default,,0,0,0,,I'll do my best.
+Dialogue: 0,0:18:28.36,0:18:29.95,Default,,0,0,0,,Who's that?
+Dialogue: 0,0:18:30.15,0:18:31.82,Default,,0,0,0,,Looks like a Marcan!
+Dialogue: 0,0:18:32.03,0:18:33.87,Default,,0,0,0,,I hear the young master brought him here.
+Dialogue: 0,0:18:34.20,0:18:35.74,Default,,0,0,0,,Millais, practice swords!
+Dialogue: 0,0:18:36.12,0:18:37.66,Default,,0,0,0,,Gratz, bring an hourglass!
+Dialogue: 0,0:18:38.16,0:18:39.49,Default,,0,0,0,,Y-Yes, sir!
+Dialogue: 0,0:18:41.83,0:18:42.87,Default,,0,0,0,,Take a sword!
+Dialogue: 0,0:18:43.12,0:18:44.12,Default,,0,0,0,,Y-yes sir!
+Dialogue: 0,0:18:46.42,0:18:52.30,Default,,0,0,0,,If you can lend one blow against me\Nbefore time runs out, you'll win.
+Dialogue: 0,0:18:52.67,0:18:56.76,Default,,0,0,0,,Father's Prowess stat is surely\Nthe highest in the land.
+Dialogue: 0,0:18:57.18,0:19:00.73,Default,,0,0,0,,But if he only needs to land one blow\NRietz might just have a chance.
+Dialogue: 0,0:19:01.23,0:19:04.48,Default,,0,0,0,,By the way, you haven't told me your name.
+Dialogue: 0,0:19:05.31,0:19:07.52,Default,,0,0,0,,We're about to duel!\NIntroduce yourself!
+Dialogue: 0,0:19:08.11,0:19:09.90,Default,,0,0,0,,Rietz Muses
+Dialogue: 0,0:19:10.19,0:19:13.90,Default,,0,0,0,,I am Raven Louvent,\Nmaster of House Louvent.
+Dialogue: 0,0:19:14.36,0:19:16.53,Default,,0,0,0,,Show me what you can do!
+Dialogue: 0,0:19:21.45,0:19:22.58,Default,,0,0,0,,That strike...
+Dialogue: 0,0:19:22.70,0:19:25.66,Default,,0,0,0,,Even with practice sword\Nit'd have cut me into two if it hit me!
+Dialogue: 0,0:19:28.00,0:19:28.79,Default,,0,0,0,,H-He's fast!
+Dialogue: 0,0:19:29.17,0:19:33.17,Default,,0,0,0,,He swung again so quickly\Nafter such a powerful attack.
+Dialogue: 0,0:19:41.31,0:19:43.48,Default,,0,0,0,,It's no use!\NFather's too strong.
+Dialogue: 0,0:19:43.48,0:19:45.69,Default,,0,0,0,,Who the hell is that Marcan?
+Dialogue: 0,0:19:45.89,0:19:47.64,Default,,0,0,0,,Even when the lord goes easy on us,
+Dialogue: 0,0:19:47.65,0:19:51.78,Default,,0,0,0,,we can barely hold on to our swords\Nlet alone land a blow on him.
+Dialogue: 0,0:19:51.94,0:19:54.94,Default,,0,0,0,,But that Marcan is actually keeping pace
+Dialogue: 0,0:19:54.99,0:19:58.70,Default,,0,0,0,,and Lord Raven is going all out, I believe.
+Dialogue: 0,0:20:04.91,0:20:06.04,Default,,0,0,0,,Rietz!
+Dialogue: 0,0:20:06.08,0:20:10.33,Default,,0,0,0,,Still, not even he can land a blow\Non the land's greatest swordsman.
+Dialogue: 0,0:20:12.80,0:20:15.93,Default,,0,0,0,,What's the matter?\NYou have little time left.
+Dialogue: 0,0:20:21.18,0:20:24.39,Default,,0,0,0,,I want you by my side helping me!
+Dialogue: 0,0:20:28.44,0:20:29.69,Default,,0,0,0,,At your insistence, then...
+Dialogue: 0,0:20:31.02,0:20:32.94,Default,,0,0,0,,I'll give my best.
+Dialogue: 0,0:20:34.07,0:20:36.62,Default,,0,0,0,,Rietz... His expression has changed.
+Dialogue: 0,0:20:37.45,0:20:39.74,Default,,0,0,0,,I know just what you're trying.
+Dialogue: 0,0:20:41.37,0:20:43.25,Default,,0,0,0,,Not bad at all, but-
+Dialogue: 0,0:20:56.17,0:20:57.09,Default,,0,0,0,,It's over.
+Dialogue: 0,0:21:03.22,0:21:04.97,Default,,0,0,0,,It grazed him?!
+Dialogue: 0,0:21:05.27,0:21:07.27,Default,,0,0,0,,That guy just landed a blow on Lord Raven.
+Dialogue: 0,0:21:07.43,0:21:10.31,Default,,0,0,0,,Just who is that Marcan?!
+Dialogue: 0,0:21:11.31,0:21:12.77,Default,,0,0,0,,You've won!
+Dialogue: 0,0:21:12.81,0:21:16.02,Default,,0,0,0,,As promised, I'll employ you as a soldier.
+Dialogue: 0,0:21:16.28,0:21:20.12,Default,,0,0,0,,Amazing! Rietz really is gifted.
+Dialogue: 0,0:21:22.03,0:21:23.49,Default,,0,0,0,,Congratulations!
+Dialogue: 0,0:21:23.53,0:21:25.20,Default,,0,0,0,,That was magnificent fight!
+Dialogue: 0,0:21:25.99,0:21:27.91,Default,,0,0,0,,Father, thank you!
+Dialogue: 0,0:21:28.71,0:21:30.05,Default,,0,0,0,,You were right!
+Dialogue: 0,0:21:30.46,0:21:33.42,Default,,0,0,0,,I sensed true talent in Rietz there.
+Dialogue: 0,0:21:33.63,0:21:36.38,Default,,0,0,0,,He may become\Na top-class swordsman in the future.
+Dialogue: 0,0:21:37.42,0:21:40.17,Default,,0,0,0,,Your ability to see\Npeople's talents is the real thing.
+Dialogue: 0,0:21:40.51,0:21:44.06,Default,,0,0,0,,You might have some exceptional\Npower of your own.
+Dialogue: 0,0:21:45.06,0:21:49.06,Default,,0,0,0,,I was worried about how you'd fare\Nin the chaotic age to come...
+Dialogue: 0,0:21:49.52,0:21:51.56,Default,,0,0,0,,But you may yet become a great man.
+Dialogue: 0,0:21:52.19,0:21:53.82,Default,,0,0,0,,Me? A great man?
+Dialogue: 0,0:21:54.27,0:21:56.02,Default,,0,0,0,,You could become a powerful noble...
+Dialogue: 0,0:21:56.48,0:21:58.48,Default,,0,0,0,,Or perhaps even the emperor himself.
+Dialogue: 0,0:21:59.61,0:22:00.61,Default,,0,0,0,,The emperor?!
+Dialogue: 0,0:22:02.11,0:22:03.44,Default,,0,0,0,,I'm joking.
+Dialogue: 0,0:22:03.70,0:22:07.04,Default,,0,0,0,,The throne is too loftly a goal\Nfor the lord of such a small domain.
+Dialogue: 0,0:22:07.62,0:22:12.04,Default,,0,0,0,,If you simply carry on the Louvent name\Nto next generation, that's enough for me.
+Dialogue: 0,0:22:12.29,0:22:15.25,Default,,0,0,0,,Hey, you were pretty awesome!\NWhere did you learn how to fence?
+Dialogue: 0,0:22:15.25,0:22:17.29,Default,,0,0,0,,Would you have a mock duel with me, too?
+Dialogue: 0,0:22:17.30,0:22:19.39,Default,,0,0,0,,I wanna know just how strong you are!
+Dialogue: 0,0:22:22.05,0:22:23.84,Default,,0,0,0,,Rietz! How are you doing?
+Dialogue: 0,0:22:27.14,0:22:28.77,Default,,0,0,0,,I don't look strange?
+Dialogue: 0,0:22:29.10,0:22:31.44,Default,,0,0,0,,I've never worn anything like this before.
+Dialogue: 0,0:22:31.98,0:22:34.07,Default,,0,0,0,,No, it looks great on you!
+Dialogue: 0,0:22:34.19,0:22:35.19,Default,,0,0,0,,Really!
+Dialogue: 0,0:22:35.73,0:22:40.23,Default,,0,0,0,,Rietz, I heard you were taking\Non servant duties as well.
+Dialogue: 0,0:22:40.61,0:22:43.28,Default,,0,0,0,,I want to help as much as I can.
+Dialogue: 0,0:22:43.49,0:22:46.16,Default,,0,0,0,,You don't have to go that far!
+Dialogue: 0,0:22:46.16,0:22:49.62,Default,,0,0,0,,We're only a very small domain.
+Dialogue: 0,0:22:49.79,0:22:55.51,Default,,0,0,0,,Still...serving in an army\Nis like a dream for me.
+Dialogue: 0,0:22:57.88,0:23:00.55,Default,,0,0,0,,If not for you, Lord Ars,
+Dialogue: 0,0:23:00.71,0:23:02.50,Default,,0,0,0,,I'd likely have died on the streets.
+Dialogue: 0,0:23:02.80,0:23:05.35,Default,,0,0,0,,I truly can't thank you enough.
+Dialogue: 0,0:23:08.56,0:23:14.32,Default,,0,0,0,,I'll spend the rest of my\Nlife repaying this debt to you.
+Dialogue: 0,0:23:15.85,0:23:16.64,Default,,0,0,0,,Okay!
+Dialogue: 0,0:23:17.11,0:23:18.65,Default,,0,0,0,,Let's do great work together!
+Dialogue: 0,0:23:19.57,0:23:23.66,Default,,0,0,0,,And so my quest to build\Nthe strongest domain began.
+Dialogue: 0,0:23:25.49,0:23:29.58,Default,,0,0,0,,Rietz, if we want to protect Lamberg,\Nwe'll need more talented people.
+Dialogue: 0,0:23:29.58,0:23:32.71,Default,,0,0,0,,Yes, it would be best to have\Nsomeone with magical talent...
+Dialogue: 0,0:23:32.70,0:23:33.37,Default,,0,0,0,,Magic!
+Dialogue: 0,0:23:33.54,0:23:34.42,Default,,0,0,0,,Fantasy!
+Dialogue: 0,0:23:34.54,0:23:35.58,Default,,0,0,0,,Yes!
+Dialogue: 0,0:23:35.67,0:23:36.80,Default,,0,0,0,,L-Lord Ars?
+Dialogue: 0,0:23:36.83,0:23:39.12,Default,,0,0,0,,Next time: "Above and Below"
